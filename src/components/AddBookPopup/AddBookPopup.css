@@ -1,0 +1,155 @@
+.add-book-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 1000;
+  display: flex;
+  padding: 16px;
+  overflow-y: auto;
+  background: #24292f66;
+}
+
+.add-book-overlay[hidden] {
+  display: none;
+}
+
+.add-book-popup {
+  box-sizing: border-box;
+  width: 100%;
+  max-width: 520px;
+  max-height: calc(100dvh - 32px);
+  margin: auto;
+  padding: 24px;
+  overflow-y: auto;
+  border: 1px solid #d0d7de;
+  border-radius: 12px;
+  color: #24292f;
+  background: #ffffff;
+  font-size: 14px;
+  line-height: 1.4;
+  box-shadow: 0 24px 64px #24292f26;
+}
+
+.add-book-header,
+.add-book-actions {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.add-book-close {
+  width: 36px;
+  height: 36px;
+  padding: 0;
+  color: #24292f;
+  background: transparent;
+  font-size: 28px;
+}
+
+.add-book-intro {
+  margin: 8px 0 16px;
+  color: #57606a;
+  font-size: 14px;
+}
+
+.add-book-form fieldset {
+  display: grid;
+  gap: 12px;
+  min-width: 0;
+  margin: 0;
+  padding: 0;
+  border: 0;
+}
+
+.add-book-field label {
+  display: block;
+  margin-bottom: 4px;
+  font-weight: 700;
+}
+
+.add-book-field label span,
+.add-book-hint {
+  color: #57606a;
+  font-size: 13px;
+  font-weight: 400;
+}
+
+.add-book-field input,
+.add-book-field textarea {
+  box-sizing: border-box;
+  display: block;
+  width: 100%;
+  height: 40px;
+  padding: 8px 12px;
+  border: 1px solid #8c959f;
+  border-radius: 6px;
+  color: #24292f;
+  background: #ffffff;
+  font: inherit;
+}
+
+.add-book-field textarea {
+  height: 88px;
+  resize: none;
+}
+
+.add-book-field input::placeholder {
+  color: #6e7781;
+}
+
+.add-book-field input:focus-visible,
+.add-book-field textarea:focus-visible {
+  outline: 3px solid #185bc4;
+  outline-offset: 2px;
+}
+
+.add-book-field [aria-invalid='true'] {
+  border-color: #b42318;
+}
+
+.add-book-hint,
+.add-book-error {
+  margin-top: 4px;
+  font-size: 12px;
+}
+
+.add-book-error {
+  color: #b42318;
+}
+
+.add-book-actions {
+  justify-content: flex-end;
+  margin-top: 20px;
+  padding-top: 14px;
+  border-top: 1px solid #d0d7de;
+}
+
+.add-book-cancel {
+  color: #24292f;
+  border-color: #8c959f;
+  background: #ffffff;
+}
+
+.add-book-save {
+  color: #ffffff;
+  background: #24292f;
+}
+
+.add-book-cancel:hover,
+.add-book-close:hover {
+  background: #f3f4f6;
+}
+
+.add-book-save:hover {
+  background: #161b22;
+}
+
+@media (max-width: 560px) {
+  .add-book-popup {
+    padding: 16px;
+  }
+
+  .add-book-actions button {
+    flex: 1;
+  }
+}

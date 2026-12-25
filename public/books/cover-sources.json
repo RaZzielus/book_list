@@ -1,0 +1,258 @@
+[
+  {
+    "uuid": "29a77728-81dd-4c43-bcd6-2fe496ad9b9d",
+    "title": "The Hobbit",
+    "matchedTitle": "The Hobbit",
+    "sourcePage": "https://openlibrary.org/works/OL27482W",
+    "sourceImage": "https://covers.openlibrary.org/b/id/14627509-M.jpg?default=false",
+    "localPath": "/books/29a77728-81dd-4c43-bcd6-2fe496ad9b9d/31031e605f12ab100eb136d27240ecff.png"
+  },
+  {
+    "uuid": "21d0bcce-af49-42c1-8d20-cd078583520b",
+    "title": "The Fellowship of the Ring",
+    "matchedTitle": "The Fellowship of the Ring",
+    "sourcePage": "https://openlibrary.org/works/OL27513W",
+    "sourceImage": "https://covers.openlibrary.org/b/id/14627060-M.jpg?default=false",
+    "localPath": "/books/21d0bcce-af49-42c1-8d20-cd078583520b/cf4cb9b02539604aab6f311732201d7a.png"
+  },
+  {
+    "uuid": "037acc19-c12b-42c5-bcda-b851f2fb9db2",
+    "title": "The Two Towers",
+    "matchedTitle": "The Two Towers",
+    "sourcePage": "https://openlibrary.org/works/OL27479W",
+    "sourceImage": "https://covers.openlibrary.org/b/id/14627564-M.jpg?default=false",
+    "localPath": "/books/037acc19-c12b-42c5-bcda-b851f2fb9db2/806c519ab1a031e20504332602c7e8ed.png"
+  },
+  {
+    "uuid": "c9760217-79b5-4c3e-a3ff-c075d85b10b8",
+    "title": "The Return of the King",
+    "matchedTitle": "The Return of the King",
+    "sourcePage": "https://openlibrary.org/works/OL27455W",
+    "sourceImage": "https://covers.openlibrary.org/b/id/14627062-M.jpg?default=false",
+    "localPath": "/books/c9760217-79b5-4c3e-a3ff-c075d85b10b8/37921ddaa9f5ac46b0458285c71a2ae1.png"
+  },
+  {
+    "uuid": "65585a32-4203-448b-8a6c-3d7d0fc451ec",
+    "title": "The Silmarillion",
+    "matchedTitle": "The Silmarillion",
+    "sourcePage": "https://openlibrary.org/works/OL27495W",
+    "sourceImage": "https://covers.openlibrary.org/b/id/14627042-M.jpg?default=false",
+    "localPath": "/books/65585a32-4203-448b-8a6c-3d7d0fc451ec/c90b47237c920ce5740df1820c3ce353.png"
+  },
+  {
+    "uuid": "0f633f6e-626f-467e-adc7-8232e893d6d4",
+    "title": "Unfinished Tales",
+    "matchedTitle": "Unfinished Tales of Númenor and Middle-earth",
+    "sourcePage": "https://openlibrary.org/works/OL27466W",
+    "sourceImage": "https://covers.openlibrary.org/b/id/9293458-M.jpg?default=false",
+    "localPath": "/books/0f633f6e-626f-467e-adc7-8232e893d6d4/ddeca6e26283f517b8fd2ffacdbbe375.png"
+  },
+  {
+    "uuid": "6086ad76-e04d-4581-94ee-0665a7d23563",
+    "title": "The Children of Húrin",
+    "matchedTitle": "The Children of Húrin",
+    "sourcePage": "https://openlibrary.org/works/OL27471W",
+    "sourceImage": "https://covers.openlibrary.org/b/id/8220298-M.jpg?default=false",
+    "localPath": "/books/6086ad76-e04d-4581-94ee-0665a7d23563/d3014cbe5c915a4d048065e09132bb38.png"
+  },
+  {
+    "uuid": "c8b22490-f5bf-4bb7-968e-bc7ef6c7951e",
+    "title": "Beren and Lúthien",
+    "matchedTitle": "Beren and Lúthien",
+    "sourcePage": "https://openlibrary.org/works/OL17755218W",
+    "sourceImage": "https://covers.openlibrary.org/b/id/12639912-M.jpg?default=false",
+    "localPath": "/books/c8b22490-f5bf-4bb7-968e-bc7ef6c7951e/b2b5914a9d3bc41941941c245be2e075.png"
+  },
+  {
+    "uuid": "9c4191f6-24c6-404c-8e5e-42752ff59ff1",
+    "title": "Foundation",
+    "matchedTitle": "Foundation",
+    "sourcePage": "https://openlibrary.org/works/OL46125W",
+    "sourceImage": "https://covers.openlibrary.org/b/id/14612610-M.jpg?default=false",
+    "localPath": "/books/9c4191f6-24c6-404c-8e5e-42752ff59ff1/39dd1a9edb30dce77f512690f7e02dc3.png"
+  },
+  {
+    "uuid": "fa6c176a-6513-4f0a-bd65-f7ccbc52506c",
+    "title": "Foundation and Empire",
+    "matchedTitle": "Foundation and Empire",
+    "sourcePage": "https://openlibrary.org/works/OL46224W",
+    "sourceImage": "https://covers.openlibrary.org/b/id/9300695-M.jpg?default=false",
+    "localPath": "/books/fa6c176a-6513-4f0a-bd65-f7ccbc52506c/da7810cd3bbfc78636f04271c857bea2.png"
+  },
+  {
+    "uuid": "afcfd45e-960e-4be4-8a1e-eb6b0388ab7d",
+    "title": "Second Foundation",
+    "matchedTitle": "Second Foundation",
+    "sourcePage": "https://openlibrary.org/works/OL46309W",
+    "sourceImage": "https://covers.openlibrary.org/b/id/9261324-M.jpg?default=false",
+    "localPath": "/books/afcfd45e-960e-4be4-8a1e-eb6b0388ab7d/237ede7575a9ed80659436bf6376646a.png"
+  },
+  {
+    "uuid": "8fe58aab-8c90-4492-9528-21e89959461e",
+    "title": "Foundation’s Edge",
+    "matchedTitle": "Foundation's Edge",
+    "sourcePage": "https://openlibrary.org/works/OL46302W",
+    "sourceImage": "https://covers.openlibrary.org/b/id/6700720-M.jpg?default=false",
+    "localPath": "/books/8fe58aab-8c90-4492-9528-21e89959461e/20ec392b75cb6be5c857b6bb2e4e7c6b.png"
+  },
+  {
+    "uuid": "0e48e62e-aac7-4436-829e-277cf38d5a19",
+    "title": "Foundation and Earth",
+    "matchedTitle": "Foundation and Earth",
+    "sourcePage": "https://openlibrary.org/works/OL46347W",
+    "sourceImage": "https://covers.openlibrary.org/b/id/9304027-M.jpg?default=false",
+    "localPath": "/books/0e48e62e-aac7-4436-829e-277cf38d5a19/a6b4fec6e33ac51d520d15218aa2b27f.png"
+  },
+  {
+    "uuid": "392e83d9-2674-4e7f-ade3-01bb4da677e3",
+    "title": "Prelude to Foundation",
+    "matchedTitle": "Prelude to Foundation",
+    "sourcePage": "https://openlibrary.org/works/OL46172W",
+    "sourceImage": "https://covers.openlibrary.org/b/id/12816973-M.jpg?default=false",
+    "localPath": "/books/392e83d9-2674-4e7f-ade3-01bb4da677e3/9a49aca93410c9e6b6c2bcecbc96f8a5.png"
+  },
+  {
+    "uuid": "4689705d-7d7d-4269-b38a-fcf0adcdf10f",
+    "title": "Forward the Foundation",
+    "matchedTitle": "Forward the Foundation",
+    "sourcePage": "https://openlibrary.org/works/OL46299W",
+    "sourceImage": "https://covers.openlibrary.org/b/id/9300894-M.jpg?default=false",
+    "localPath": "/books/4689705d-7d7d-4269-b38a-fcf0adcdf10f/66a720ac1bee357cfdb605f7b39ded06.png"
+  },
+  {
+    "uuid": "056000a7-6c94-40c9-ae3f-7bc0e1735cf3",
+    "title": "I, Robot",
+    "matchedTitle": "I, Robot",
+    "sourcePage": "https://openlibrary.org/works/OL46241W",
+    "sourceImage": "https://covers.openlibrary.org/b/id/12385229-M.jpg?default=false",
+    "localPath": "/books/056000a7-6c94-40c9-ae3f-7bc0e1735cf3/28a17ab2c98f5ff49589714e54312e76.png"
+  },
+  {
+    "uuid": "9fb0bc8f-d1f4-4d71-bade-aaf997d23405",
+    "title": "The Caves of Steel",
+    "matchedTitle": "The Caves of Steel",
+    "sourcePage": "https://openlibrary.org/works/OL46401W",
+    "sourceImage": "https://covers.openlibrary.org/b/id/13790511-M.jpg?default=false",
+    "localPath": "/books/9fb0bc8f-d1f4-4d71-bade-aaf997d23405/fd95ef3fa8631429cb71ff0ba3dfa437.png"
+  },
+  {
+    "uuid": "e67cf382-ccaa-4830-b618-244f6f327f2f",
+    "title": "The Naked Sun",
+    "matchedTitle": "The Naked Sun",
+    "sourcePage": "https://openlibrary.org/works/OL46398W",
+    "sourceImage": "https://covers.openlibrary.org/b/id/6542967-M.jpg?default=false",
+    "localPath": "/books/e67cf382-ccaa-4830-b618-244f6f327f2f/6ed0f563bb155bd5469541aef56a44fe.png"
+  },
+  {
+    "uuid": "5041aec0-689b-44d7-b432-de56c6a82e1b",
+    "title": "The Robots of Dawn",
+    "matchedTitle": "The Robots of Dawn",
+    "sourcePage": "https://openlibrary.org/works/OL46377W",
+    "sourceImage": "https://covers.openlibrary.org/b/id/14372309-M.jpg?default=false",
+    "localPath": "/books/5041aec0-689b-44d7-b432-de56c6a82e1b/f4de6bf9e50abb6a2485ca6700185064.png"
+  },
+  {
+    "uuid": "31b07d1c-e394-408f-bb2e-1a473ee41dd4",
+    "title": "Robots and Empire",
+    "matchedTitle": "Robots and Empire",
+    "sourcePage": "https://openlibrary.org/works/OL46178W",
+    "sourceImage": "https://covers.openlibrary.org/b/id/9302088-M.jpg?default=false",
+    "localPath": "/books/31b07d1c-e394-408f-bb2e-1a473ee41dd4/6c980a19a975df3f539c4a47ddae17e8.png"
+  },
+  {
+    "uuid": "2865f170-180f-4591-bb60-bb73b59d580a",
+    "title": "The End of Eternity",
+    "matchedTitle": "The End of Eternity",
+    "sourcePage": "https://openlibrary.org/works/OL46108W",
+    "sourceImage": "https://covers.openlibrary.org/b/id/6622699-M.jpg?default=false",
+    "localPath": "/books/2865f170-180f-4591-bb60-bb73b59d580a/1390090b7f8e478cac0212950e8725f6.png"
+  },
+  {
+    "uuid": "071033de-3507-49d3-968e-79b39f264250",
+    "title": "The Gods Themselves",
+    "matchedTitle": "The Gods Themselves",
+    "sourcePage": "https://openlibrary.org/isbn/9780553288100",
+    "sourceImage": "https://covers.openlibrary.org/b/isbn/9780553288100-M.jpg?default=false",
+    "localPath": "/books/071033de-3507-49d3-968e-79b39f264250/dbdaebd2413b3f64751032233aab6a6b.png"
+  },
+  {
+    "uuid": "629d4115-64bd-438a-8bc2-167843a7d64c",
+    "title": "Pebble in the Sky",
+    "matchedTitle": "Pebble in the Sky",
+    "sourcePage": "https://openlibrary.org/works/OL46402W",
+    "sourceImage": "https://covers.openlibrary.org/b/id/6550102-M.jpg?default=false",
+    "localPath": "/books/629d4115-64bd-438a-8bc2-167843a7d64c/7e66b8248f488ca35c92eb581b7df37e.png"
+  },
+  {
+    "uuid": "af2d35dc-210d-438d-8c99-f71264318961",
+    "title": "The Stars, Like Dust",
+    "matchedTitle": "The Stars, Like Dust",
+    "sourcePage": "https://openlibrary.org/works/OL46399W",
+    "sourceImage": "https://covers.openlibrary.org/b/id/6565338-M.jpg?default=false",
+    "localPath": "/books/af2d35dc-210d-438d-8c99-f71264318961/e3c7aa1f539809c3448bd96146a33233.png"
+  },
+  {
+    "uuid": "60d4ac23-8b2a-47e5-b7e8-3c459a405b47",
+    "title": "The Currents of Space",
+    "matchedTitle": "The Currents of Space",
+    "sourcePage": "https://openlibrary.org/works/OL46385W",
+    "sourceImage": "https://covers.openlibrary.org/b/id/14616014-M.jpg?default=false",
+    "localPath": "/books/60d4ac23-8b2a-47e5-b7e8-3c459a405b47/ea8ee130d0de146f5d9ee04d24b5bb5e.png"
+  },
+  {
+    "uuid": "a807b818-9ea1-4870-b3a7-3781fe66896a",
+    "title": "Harry Potter and the Philosopher’s Stone",
+    "matchedTitle": "Harry Potter and the Philosopher's Stone",
+    "sourcePage": "https://openlibrary.org/works/OL82563W",
+    "sourceImage": "https://covers.openlibrary.org/b/id/15155833-M.jpg?default=false",
+    "localPath": "/books/a807b818-9ea1-4870-b3a7-3781fe66896a/01e9a8cd796e302753038980f380a78c.png"
+  },
+  {
+    "uuid": "f951d706-d8d9-4bb8-963e-e52fa3239876",
+    "title": "Harry Potter and the Chamber of Secrets",
+    "matchedTitle": "Harry Potter and the Chamber of Secrets",
+    "sourcePage": "https://openlibrary.org/works/OL82537W",
+    "sourceImage": "https://covers.openlibrary.org/b/id/15158664-M.jpg?default=false",
+    "localPath": "/books/f951d706-d8d9-4bb8-963e-e52fa3239876/fe633f1a741f9d31726a3e224d205ca2.png"
+  },
+  {
+    "uuid": "a61538d6-fb08-41e2-a7b0-ad1ac035a43a",
+    "title": "Harry Potter and the Prisoner of Azkaban",
+    "matchedTitle": "Harry Potter and the Prisoner of Azkaban",
+    "sourcePage": "https://openlibrary.org/works/OL82536W",
+    "sourceImage": "https://covers.openlibrary.org/b/id/10580435-M.jpg?default=false",
+    "localPath": "/books/a61538d6-fb08-41e2-a7b0-ad1ac035a43a/7653cbac5504674d8bb898c9ec15197a.png"
+  },
+  {
+    "uuid": "3e0e5ad9-fabf-45f6-8ccf-974e32d21fe2",
+    "title": "Harry Potter and the Goblet of Fire",
+    "matchedTitle": "Harry Potter and the Goblet of Fire",
+    "sourcePage": "https://openlibrary.org/works/OL82560W",
+    "sourceImage": "https://covers.openlibrary.org/b/id/12059372-M.jpg?default=false",
+    "localPath": "/books/3e0e5ad9-fabf-45f6-8ccf-974e32d21fe2/1c848dbbe183e11527ea1be44f740f4c.png"
+  },
+  {
+    "uuid": "43fa24bb-893a-472e-a474-2deeb1f25a5b",
+    "title": "Harry Potter and the Order of the Phoenix",
+    "matchedTitle": "Harry Potter and the Order of the Phoenix",
+    "sourcePage": "https://openlibrary.org/works/OL82548W",
+    "sourceImage": "https://covers.openlibrary.org/b/id/15158666-M.jpg?default=false",
+    "localPath": "/books/43fa24bb-893a-472e-a474-2deeb1f25a5b/4af4e99601df2d653d17cb7e482766f5.png"
+  },
+  {
+    "uuid": "df82435f-c63a-47bd-ad5a-c0d7ec7a49c1",
+    "title": "Harry Potter and the Half-Blood Prince",
+    "matchedTitle": "Harry Potter and the Half-Blood Prince",
+    "sourcePage": "https://openlibrary.org/works/OL82565W",
+    "sourceImage": "https://covers.openlibrary.org/b/id/10716273-M.jpg?default=false",
+    "localPath": "/books/df82435f-c63a-47bd-ad5a-c0d7ec7a49c1/46b9b6914c4625368269dd9c909e18df.png"
+  },
+  {
+    "uuid": "00875f42-32c1-431c-bad4-21b9fc26e11f",
+    "title": "Harry Potter and the Deathly Hallows",
+    "matchedTitle": "Harry Potter and the Deathly Hallows",
+    "sourcePage": "https://openlibrary.org/works/OL82586W",
+    "sourceImage": "https://covers.openlibrary.org/b/id/15158660-M.jpg?default=false",
+    "localPath": "/books/00875f42-32c1-431c-bad4-21b9fc26e11f/c4c437be849c44fb1db252a68c3deff1.png"
+  }
+]
