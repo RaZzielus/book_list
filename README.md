@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # React Book List
 
 A simple book list application built with React, TypeScript, Vite, and CSS.
@@ -52,3 +53,7 @@ src/
 ```
 
 Book cover images are sourced from Open Library and stored locally.
+=======
+# book_list
+Book list assesment
+>>>>>>> 8ba623fdfc9fe155a3f805da241b66b1f74bfa40
