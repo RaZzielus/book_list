@@ -25,11 +25,11 @@ describe('BookList', () => {
     );
   });
 
-  it('displays a maximum of six books per page', () => {
+  it('displays a maximum of ten books per page', () => {
     render(<BookList />);
 
     expect(screen.getAllByRole('listitem')).toHaveLength(
-      Math.min(6, bookListData.length)
+      Math.min(10, bookListData.length)
     );
   });
 

@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 # React Book List
 
 A simple book list application built with React, TypeScript, Vite, and CSS.
@@ -15,7 +14,7 @@ npm run dev
 ## Features
 
 - Initial collection of 32 books with local cover images.
-- Pagination with six books per page.
+- Pagination with ten books per page.
 - Show/hide book descriptions.
 - Add Book popup with form validation.
 - Optional description and cover URL.
@@ -53,7 +52,3 @@ src/
 ```
 
 Book cover images are sourced from Open Library and stored locally.
-=======
-# book_list
-Book list assesment
->>>>>>> 8ba623fdfc9fe155a3f805da241b66b1f74bfa40

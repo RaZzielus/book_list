@@ -12,7 +12,9 @@ export async function validate<T extends object>(
 
   for (const field of Object.keys(rules) as (keyof T)[]) {
     const rule = rules[field];
-    if (!rule) continue;
+    if (!rule) {
+      continue;
+    }
 
     const value = String(data[field] ?? '').trim();
     const fieldName = String(field);
@@ -30,7 +32,9 @@ export async function validate<T extends object>(
 
     if (value && rule.customValidationFunc) {
       const error = await rule.customValidationFunc(value);
-      if (error) errors[field] = error;
+      if (error) {
+        errors[field] = error;
+      }
     }
   }
 

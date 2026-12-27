@@ -5,13 +5,17 @@ import type { ValidationRule } from '../../helpers/ValidationHelper';
 import type { Book } from '../../types/Book';
 import './AddBookPopup.css';
 
+type BookFormFields = Omit<Book, 'uuid'>;
+
 type AddBookPopupProps = {
   isOpen: boolean;
-  onSave: (book: Omit<Book, 'uuid'>) => void;
+  onSave: (book: BookFormFields) => void;
   onClose: () => void;
 };
 
-type FormErrors = Partial<Record<keyof Book | 'submit', string>>;
+type FormErrors = Partial<
+  Record<keyof BookFormFields | 'submit', string>
+>;
 
 async function validateImageUrl(imageUrl: string): Promise<string | null> {
   try {
@@ -59,8 +63,8 @@ async function validateImageUrl(imageUrl: string): Promise<string | null> {
   return null;
 }
 
-function validateBook(book: Omit<Book, 'uuid'>): Promise<FormErrors> {
-  const rules: Partial<Record<keyof  Omit<Book, 'uuid'>, ValidationRule>> = {
+function validateBook(book: BookFormFields): Promise<FormErrors> {
+  const rules: Partial<Record<keyof BookFormFields, ValidationRule>> = {
     title: { required: true, maxLength: 200 },
     author: { required: true, maxLength: 120 },
     description: { maxLength: 2000 },
@@ -70,7 +74,7 @@ function validateBook(book: Omit<Book, 'uuid'>): Promise<FormErrors> {
   return validate(book, rules);
 }
 
-function getBookFromForm(form: HTMLFormElement): Omit<Book, 'uuid'> {
+function getBookFromForm(form: HTMLFormElement): BookFormFields {
   const values = new FormData(form);
 
   return {
